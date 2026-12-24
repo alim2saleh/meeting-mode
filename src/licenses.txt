@@ -1,0 +1,9 @@
+Meeting mode
+
+The Quick Settings button (source\meeting-mode-tile.wh.cpp) is under the GNU GPL v3:
+https://www.gnu.org/licenses/gpl-3.0.html
+It is derived from "Quick Share Tile" 1.0.0 by ThePsychof (GPL-3.0-only).
+
+Windhawk 1.7.3 by Ramen Software is under the GNU GPL v3. Setup carries its official,
+unchanged installer. Source: https://github.com/ramensoftware/windhawk
+libc++ and libunwind come from the LLVM project (Apache-2.0 with LLVM exceptions).
